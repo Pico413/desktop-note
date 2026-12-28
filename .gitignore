@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+便签数据.json
+便签背景.png
+.venv/
